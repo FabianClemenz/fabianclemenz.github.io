@@ -34,7 +34,7 @@ The first VPC you create automatically becomes the default VPC. Every newly crea
 
 ## Server Installation
 
-After the basic server configuration (see my article [Basic Server Security](https://fabianclemenz.github.io/posts/basic-server-security)), the Datadog Agent port also needs to be opened. This is done with the command `sudo ufw allow 8126`. Since the Datadog Agent will be run as a Docker container, Docker must be installed on the server. Docker provides a good guide for this: [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/).
+After the basic server configuration (see my article [Basic Server Security](https://fabianclemenz.github.io/posts/basic-server-security)), the Datadog Agent port also needs to be opened. This is done with the command `sudo ufw allow from <vpc ip range> to any port 8126`. Since the Datadog Agent will be run as a Docker container, Docker must be installed on the server. Docker provides a good guide for this: [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/).
 
 After installation, create a folder inside the `/opt` directory so that any user can configure the agent, using the command: `sudo mkdir /opt/datadog-agent`.
 
@@ -45,8 +45,7 @@ services:
   dd-agent:
     image: datadog/agent:latest
     container_name: datadog-agent
-    ports:
-      - 8126:8126
+    network_mode: host
     restart: always
     environment:
       DD_SITE: "<datadog-site>"
