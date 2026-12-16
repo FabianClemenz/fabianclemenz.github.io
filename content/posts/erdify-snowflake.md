@@ -2,8 +2,8 @@
 title = "ER Diagrams for Snowflake, Without a Connection"
 authors = ["Fabian Clemenz"]
 description = "How to draw an ER diagram of a Snowflake schema with erdify, from a GET_DDL export or a dbt project"
-tags = ["snowflake", "dbt", "sql", "erd", "data warehouse", "open source", "erdify"]
-categories = ["programming", "open source"]
+tags = ["erdify", "Databases", "Snowflake", "dbt", "Open Source"]
+categories = ["Programming", "Open Source"]
 series = ["erdify"]
 slug = "erdify-snowflake"
 date = 2026-12-16T13:30:00+01:00

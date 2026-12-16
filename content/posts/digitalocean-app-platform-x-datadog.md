@@ -2,8 +2,8 @@
 title = "DigitalOcean App Platform X Datadog"
 authors = ["Fabian Clemenz"]
 description = "How to get Monitoring up and running"
-tags = ["digitalocean", "datadog", "monitoring", "server", "apm", "firewall"]
-categories = ["infrastructure", "monitoring"]
+tags = ["DigitalOcean", "Monitoring", "Server"]
+categories = ["Infrastructure", "Monitoring"]
 slug = "digitalocean-app-platform-x-datadog"
 date = 2025-11-26T08:55:34+01:00
 draft = false

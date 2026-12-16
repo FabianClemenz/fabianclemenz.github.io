@@ -1,6 +1,7 @@
 baseURL = "/"
 title = "Fabian Clemenz"
 theme = "coder"
+capitalizeListTitles = false
 languagecode = "en"
 defaultcontentlanguage = "en"
 
@@ -9,6 +10,10 @@ defaultcontentlanguage = "en"
 
 [markup.highlight]
 style = "github-dark"
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
 
 [params]
   author = "Fabian Clemenz"
@@ -21,6 +26,9 @@ style = "github-dark"
   favicon_16 = "images/favicon.png"
 
   since = 2023
+
+  customCSS = ["css/custom.css"]
+  images = ["images/social-preview.png"] # link previews; a post can set its own
 
   colorScheme = "auto"
   hidecolorschemetoggle = false
@@ -57,6 +65,12 @@ style = "github-dark"
   weight = 5
   url = "https://devsuit.de"
 
+[[params.social]]
+  name = "RSS"
+  icon = "fa fa-rss fa-2x"
+  weight = 6
+  url = "/posts/index.xml"
+
 [[menu.main]]
   name = "About"
   weight = 1
@@ -65,3 +79,7 @@ style = "github-dark"
   name = "Blog"
   weight = 2
   url  = "posts/"
+[[menu.main]]
+  name = "Topics"
+  weight = 3
+  url  = "tags/"

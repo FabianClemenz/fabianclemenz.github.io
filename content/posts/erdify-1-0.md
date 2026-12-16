@@ -2,8 +2,9 @@
 title = "erdify 1.0: Five Frameworks, One Diagram"
 authors = ["Fabian Clemenz"]
 description = "sqlmodel-to-erd became erdify: what changed on the way to 1.0, and how to keep an ER diagram in sync with your code in CI"
-tags = ["python", "erd", "django", "sqlalchemy", "sqlmodel", "mermaid", "ci", "open source", "erdify"]
-categories = ["programming", "open source"]
+tags = ["erdify", "Python", "Django", "Databases", "CI", "Open Source"]
+images = ["images/posts/erdify-frameworks.png"]
+categories = ["Programming", "Open Source"]
 series = ["erdify"]
 slug = "erdify-1-0"
 date = 2026-10-26T12:00:00+01:00

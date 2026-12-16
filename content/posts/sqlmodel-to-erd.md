@@ -2,8 +2,8 @@
 title = "sqlmodel-to-erd: ER Diagrams Straight From Your Models"
 authors = ["Fabian Clemenz"]
 description = "A small tool that reads SQLModel classes and writes a PlantUML ER diagram, without a database and without importing your code"
-tags = ["python", "sqlmodel", "erd", "plantuml", "open source", "erdify"]
-categories = ["programming", "open source"]
+tags = ["erdify", "Python", "Databases", "Open Source"]
+categories = ["Programming", "Open Source"]
 series = ["erdify"]
 slug = "sqlmodel-to-erd"
 date = 2026-02-03T16:00:00+01:00

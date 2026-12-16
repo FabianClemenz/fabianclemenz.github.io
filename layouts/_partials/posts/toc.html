@@ -1,0 +1,17 @@
+{{- /* Table of contents: beside the post on wide screens, collapsible above the text otherwise. */ -}}
+{{- $toc := .page.TableOfContents -}}
+{{- if ge (len (findRE `<a href="#` $toc)) 3 -}}
+  {{- if eq .variant "sidebar" -}}
+    <aside class="toc-sidebar">
+      <div class="toc-sticky" role="navigation" aria-label="Table of contents">
+        <p class="toc-title">On this page</p>
+        {{ $toc }}
+      </div>
+    </aside>
+  {{- else -}}
+    <details class="toc-inline">
+      <summary>On this page</summary>
+      {{ $toc }}
+    </details>
+  {{- end -}}
+{{- end -}}

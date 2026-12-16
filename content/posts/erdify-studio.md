@@ -2,8 +2,8 @@
 title = "erdify-studio: Arrange Your ER Diagram, Keep It in Git"
 authors = ["Fabian Clemenz"]
 description = "Drag and drop for generated ER diagrams, with a layout file that lives in git and is checked in CI"
-tags = ["python", "erd", "erdify", "erdify-studio", "ci", "open source"]
-categories = ["programming", "open source"]
+tags = ["erdify", "Databases", "CI", "Open Source"]
+categories = ["Programming", "Open Source"]
 series = ["erdify"]
 slug = "erdify-studio"
 date = 2026-11-24T14:30:00+01:00

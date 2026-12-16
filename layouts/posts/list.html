@@ -11,6 +11,10 @@
       </h1>
     </header>
     {{ .Content }}
+    <p class="list-links">
+      <a href="{{ "tags/" | relURL }}">Browse by topic</a> ·
+      <a href="{{ "posts/index.xml" | relURL }}">RSS feed</a>
+    </p>
     <ul>
       {{- range .Paginator.Pages -}}
         {{- .Render "li" -}}

@@ -2,8 +2,8 @@
 title = "Shipping a Vue App Inside a Python Package"
 authors = ["Fabian Clemenz"]
 description = "How to put a built frontend into a wheel, so that pip install is enough and nobody needs Node. With the checks that keep it working"
-tags = ["python", "vue", "vite", "packaging", "hatchling", "wheel", "erdify-studio"]
-categories = ["programming"]
+tags = ["Python", "Vue", "Packaging", "erdify"]
+categories = ["Programming"]
 series = ["erdify"]
 slug = "vue-app-in-a-python-package"
 date = 2026-12-08T10:15:00+01:00

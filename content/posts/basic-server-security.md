@@ -2,8 +2,8 @@
 title = "Basic Server Security"
 authors = ["Fabian Clemenz"]
 description = "This article shows which basics should be applied to every sever installation, before even start installing software on it"
-tags = ["server", "security", "ubuntu", "ssh", "firewall", "sudo"]
-categories = ["infrastructure", "security", "101"]
+tags = ["Security", "Server"]
+categories = ["Infrastructure", "Security", "101"]
 series = ["server security 101"]
 slug = "basic-server-security"
 date = 2025-11-20T08:55:34+01:00

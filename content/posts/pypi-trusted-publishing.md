@@ -2,8 +2,8 @@
 title = "Publishing to PyPI Without an API Token"
 authors = ["Fabian Clemenz"]
 description = "How to release a Python package from GitHub Actions with Trusted Publishing, uv and a manual approval, without storing a secret"
-tags = ["python", "pypi", "github actions", "uv", "oidc", "security", "supply chain"]
-categories = ["infrastructure", "security", "programming"]
+tags = ["Python", "Packaging", "Security", "CI"]
+categories = ["Infrastructure", "Security", "Programming"]
 slug = "pypi-trusted-publishing"
 date = 2026-12-03T08:50:00+01:00
 draft = false

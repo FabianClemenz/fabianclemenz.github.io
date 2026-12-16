@@ -2,8 +2,8 @@
 title = "Ground-Truth Tests: Stop Asking Your Parser If It Is Right"
 authors = ["Fabian Clemenz"]
 description = "Golden files only prove that your output didn't change. How comparing a parser with the real library found bugs that all other tests had missed"
-tags = ["python", "testing", "pytest", "django", "sqlalchemy", "pydantic", "erdify"]
-categories = ["programming", "testing"]
+tags = ["erdify", "Python", "Django", "Testing"]
+categories = ["Programming", "Testing"]
 series = ["erdify"]
 slug = "ground-truth-tests"
 date = 2026-11-17T09:20:00+01:00

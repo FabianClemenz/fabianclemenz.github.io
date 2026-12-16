@@ -2,8 +2,9 @@
 title = "Designing a 3D Print by Talking to Blender"
 authors = ["Fabian Clemenz"]
 description = "Connecting Claude Code to Blender through MCP and designing a hood for my doorbell camera. What worked, what came out mirrored, and what you should know about security"
-tags = ["blender", "mcp", "claude code", "3d printing", "python", "smart home"]
-categories = ["maker", "programming"]
+tags = ["3D Printing", "MCP", "Claude Code", "Python"]
+images = ["images/posts/blender-hood-v1-v2.png"]
+categories = ["Maker", "Programming"]
 slug = "blender-mcp-3d-printing"
 date = 2026-11-28T17:45:00+01:00
 draft = false

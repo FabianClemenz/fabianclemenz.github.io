@@ -1,0 +1,107 @@
+/* Site-specific additions to the coder theme. 1rem = 10px. */
+
+/* Justified text leaves uneven gaps between words */
+.content article p {
+  text-align: left;
+}
+
+/* Post lists with descriptions */
+.list .list-links {
+  margin: 0;
+}
+
+.list ul li.post-item {
+  display: flex;
+  margin-bottom: 2.4rem;
+}
+
+.list ul li.post-item .date {
+  flex: 0 0 17rem;
+  text-align: left;
+  margin-right: 2rem;
+}
+
+.list ul li.post-item p {
+  margin: 0.4rem 0 0;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  opacity: 0.75;
+}
+
+@media only screen and (max-width: 768px) {
+  .list ul li.post-item {
+    display: block;
+  }
+}
+
+/* Topics page: align with the heading */
+.content .taxonomy ul {
+  padding-left: 0;
+}
+
+/* Table of contents */
+.content .post {
+  position: relative;
+}
+
+.toc-sidebar {
+  display: none;
+}
+
+.toc-inline {
+  margin-bottom: 3.2rem;
+}
+
+.toc-inline summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toc-sidebar ul,
+.toc-inline ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-sidebar ul ul,
+.toc-inline ul ul {
+  padding-left: 1.2rem;
+}
+
+.toc-sidebar li,
+.toc-inline li {
+  margin: 0.8rem 0;
+  line-height: 1.4;
+}
+
+/* Room for the sidebar: 900px container + 2 x 240px */
+@media only screen and (min-width: 1380px) {
+  .toc-inline {
+    display: none;
+  }
+
+  .toc-sidebar {
+    display: block;
+    position: absolute;
+    top: 6.4rem;
+    bottom: 0;
+    left: 100%;
+    width: 22rem;
+    font-size: 1.4rem;
+  }
+
+  .toc-sticky {
+    position: sticky;
+    top: 3.2rem;
+    max-height: calc(100vh - 12rem);
+    overflow-y: auto;
+    padding-left: 1.6rem;
+    border-left: 1px solid rgba(128, 128, 128, 0.4);
+  }
+
+  .toc-sidebar .toc-title {
+    margin: 0 0 0.8rem;
+    font-weight: 600;
+  }
+}

@@ -2,8 +2,8 @@
 title = "Home Assistant and MCP: Never Without OAuth"
 authors = ["Fabian Clemenz"]
 description = "How to connect Claude Code to Home Assistant with ha-mcp, and why an MCP endpoint without OAuth is one leaked URL away from giving strangers your home"
-tags = ["home assistant", "mcp", "oauth2", "claude code", "security", "smart home", "nabu casa"]
-categories = ["smart home", "security"]
+tags = ["Smart Home", "MCP", "Claude Code", "Security"]
+categories = ["Smart Home", "Security"]
 slug = "home-assistant-mcp-oauth"
 date = 2026-12-13T16:30:00+01:00
 draft = false

@@ -1,0 +1,6 @@
+{{ define "title" }}
+  {{- .Title | humanize }} · {{ .Site.Title -}}
+{{ end }}
+{{ define "content" }}
+  {{ partial "terms.html" . }}
+{{ end }}
